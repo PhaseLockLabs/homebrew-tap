@@ -1,25 +1,25 @@
 class Spedyctl < Formula
   desc "SPEdy device control interface"
   homepage "https://github.com/PhaseLockLabs/spedy-releases"
-  version "0.1.3"
+  version "0.1.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.3/spedyctl-aarch64-apple-darwin.tar.xz"
-      sha256 "e8d391122affa3ee49845c9203234ea578cceb30395c420b7f61529781a9d54f"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.4/spedyctl-aarch64-apple-darwin.tar.xz"
+      sha256 "15e199354c3bec55c49cbb0111596c763c56668ec401d83db9b86ee494d2be10"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.3/spedyctl-x86_64-apple-darwin.tar.xz"
-      sha256 "f6ff9e31cb629f7a03587b57834a6dc7f3e37cdc3654187cf0e8a51c3ca9e058"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.4/spedyctl-x86_64-apple-darwin.tar.xz"
+      sha256 "7ae990f58f6395d95b545762f6645759658ef639ca73bc9647c84d401394c385"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.3/spedyctl-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1b83d60fe922ff5e1f9ced39d7f54c5a5a767e5d6d620cf2db3c7a865754f48e"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.4/spedyctl-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ab6a4cce1e65898c8df8b898ae997bb4f5d60ed1d0a5e81a4cb7a0c1004ad7fc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.3/spedyctl-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "51c655c6263b9a43e26edaad4aa6f10e63da78a8cd50a7f920bf06ae698dcd4e"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.4/spedyctl-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "243da6930232c680259ddb0e966c8a15f1a3c810b7c4816863b061c476ed8818"
     end
   end
   license "LicenseRef-Proprietary"
