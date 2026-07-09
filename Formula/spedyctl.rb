@@ -1,22 +1,34 @@
 class Spedyctl < Formula
   desc "SPEdy device control interface"
   homepage "https://github.com/PhaseLockLabs/spedy-releases"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.2/spedyctl-aarch64-apple-darwin.tar.xz"
-      sha256 "5d8055253bbc13e1639ba22b49b1f8a4e47ebafb523d5a22d622e986b6ed8db4"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.3/spedyctl-aarch64-apple-darwin.tar.xz"
+      sha256 "e8d391122affa3ee49845c9203234ea578cceb30395c420b7f61529781a9d54f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.2/spedyctl-x86_64-apple-darwin.tar.xz"
-      sha256 "2f9f3fa94781c901af967fee3df1f823843c89b1c651b7c30e597cb3ec81d7a5"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.3/spedyctl-x86_64-apple-darwin.tar.xz"
+      sha256 "f6ff9e31cb629f7a03587b57834a6dc7f3e37cdc3654187cf0e8a51c3ca9e058"
+    end
+  end
+  if OS.linux?
+    if Hardware::CPU.arm?
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.3/spedyctl-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1b83d60fe922ff5e1f9ced39d7f54c5a5a767e5d6d620cf2db3c7a865754f48e"
+    end
+    if Hardware::CPU.intel?
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.3/spedyctl-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "51c655c6263b9a43e26edaad4aa6f10e63da78a8cd50a7f920bf06ae698dcd4e"
     end
   end
   license "LicenseRef-Proprietary"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin": {},
-    "x86_64-apple-darwin":  {},
+    "aarch64-apple-darwin":      {},
+    "aarch64-unknown-linux-gnu": {},
+    "x86_64-apple-darwin":       {},
+    "x86_64-unknown-linux-gnu":  {},
   }.freeze
 
   def target_triple
@@ -37,6 +49,8 @@ class Spedyctl < Formula
   def install
     bin.install "spedyctl" if OS.mac? && Hardware::CPU.arm?
     bin.install "spedyctl" if OS.mac? && Hardware::CPU.intel?
+    bin.install "spedyctl" if OS.linux? && Hardware::CPU.arm?
+    bin.install "spedyctl" if OS.linux? && Hardware::CPU.intel?
 
     install_binary_aliases!
 
