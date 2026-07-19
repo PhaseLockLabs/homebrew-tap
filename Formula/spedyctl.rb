@@ -1,25 +1,25 @@
 class Spedyctl < Formula
   desc "SPEdy device control interface"
   homepage "https://github.com/PhaseLockLabs/spedy-releases"
-  version "0.1.5"
+  version "0.1.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.5/spedyctl-aarch64-apple-darwin.tar.xz"
-      sha256 "442a3749df236eeb8812b59e7e9730d0938c0eeec4f92ddd7489022fc1e0dcde"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.6/spedyctl-aarch64-apple-darwin.tar.xz"
+      sha256 "b191f3980177d4a5213906f93d431723b346adc5ba9c7b8371d395b75812295f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.5/spedyctl-x86_64-apple-darwin.tar.xz"
-      sha256 "f242a4670bbc7c307d3e67036189a80152c0c9dd001272ec74a638f371eafbab"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.6/spedyctl-x86_64-apple-darwin.tar.xz"
+      sha256 "b3af3b39c98be25e22ebacd8c77a8f247660ea46dd3afac9413364675bec21c1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.5/spedyctl-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "97209b691e49e5b99197ad287fdf2188695c72e3cb3deb58e286dfeead09f7eb"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.6/spedyctl-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9a6c9387a8bfb82370e2d79569514a2b3a81048fbbf7ff4cfa8c0f6f8728c1d9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.5/spedyctl-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b3f55260a880a65bab1652a037e2c06a11fda2838fbd1598874caa6a6ebdee32"
+      url "https://github.com/PhaseLockLabs/spedy-releases/releases/download/v0.1.6/spedyctl-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b1b2eb14bb0125fe9e1c452aebdaba00ed17939908f5eafb95e36e764c843ad5"
     end
   end
   license "LicenseRef-Proprietary"
@@ -28,6 +28,7 @@ class Spedyctl < Formula
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
     "x86_64-apple-darwin":       {},
+    "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
 
